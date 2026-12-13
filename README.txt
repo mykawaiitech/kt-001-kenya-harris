@@ -1,0 +1,2 @@
+KT-001 Royal Emerald V2
+Upload index.html, style.css, site.js and assets/ to the repository root. Open index.html locally to preview. Private GitHub repository does not publish a website by itself. Obtain Kenya’s approval before deployment, especially for the honor photo and academic summaries. Full papers, diploma, credential IDs and master resume are intentionally excluded from public assets. Confirm employment dates before adding a downloadable resume. No Cloudflare configuration included.

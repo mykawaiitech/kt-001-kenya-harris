@@ -1,0 +1,1 @@
+const filter=document.querySelector('#filter');filter.addEventListener('change',()=>{document.querySelectorAll('.case').forEach(card=>{card.hidden=filter.value!=='all'&&card.dataset.topic!==filter.value;});});
